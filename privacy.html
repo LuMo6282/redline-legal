@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Redline</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 48px 20px 96px;
+    background: #0A0A0A; color: #E8E8E8;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  a { color: #00FF88; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.5px; }
+  h2 { font-size: 19px; margin: 40px 0 10px; letter-spacing: -0.2px; }
+  h3 { font-size: 16px; margin: 26px 0 6px; color: #C9C9C9; }
+  .kicker { font-size: 11px; letter-spacing: 2px; color: #00FF88; text-transform: uppercase; margin-bottom: 10px; }
+  .meta { color: #8A8A8A; font-size: 14px; margin: 0 0 8px; }
+  p, li { color: #C9C9C9; }
+  li { margin-bottom: 6px; }
+  hr { border: 0; border-top: 1px solid #1F1F1F; margin: 40px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: 15px; display: block; overflow-x: auto; }
+  th, td { border: 1px solid #222; padding: 9px 11px; text-align: left; vertical-align: top; }
+  th { color: #FFF; background: #131313; font-weight: 600; }
+  .callout { border: 1px solid rgba(0,255,136,0.25); background: rgba(0,255,136,0.05); border-radius: 10px; padding: 14px 16px; margin: 20px 0; }
+  .callout p { margin: 0; color: #DFF7EA; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid #1F1F1F; color: #6E6E6E; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="kicker">Redline</div>
+<h1>Privacy Policy</h1>
+<p class="meta">Effective 14 August 2026 &middot; Last updated 14 August 2026</p>
+
+<p>Redline is a training advisor app for hybrid athletes. It reads your health and training
+data to calculate a daily readiness score and to generate coaching guidance. This policy
+explains what we collect, why, who it is shared with, and how you control it.</p>
+
+<p>Redline is operated by Lucas Moraca ("Redline", "we", "us"). If you have any question about
+this policy, contact <a href="mailto:lucasmoraca12@gmail.com">lucasmoraca12@gmail.com</a>.</p>
+
+<div class="callout">
+  <p><strong>The short version:</strong> we collect the health and training data you give us in
+  order to coach you. We do not sell it, we do not use it for advertising, and we never use
+  Apple Health data for marketing or data mining. You can delete your account and all of its
+  data at any time.</p>
+</div>
+
+<hr>
+
+<h2>1. Information we collect</h2>
+
+<h3>Account information</h3>
+<p>When you create an account we collect your email address and a securely hashed password.
+Authentication is handled by Supabase Auth. We never store your password in readable form.</p>
+
+<h3>Health and fitness data from Apple Health</h3>
+<p>With your explicit permission, Redline reads the following from Apple HealthKit:</p>
+<ul>
+  <li>Heart rate variability (SDNN)</li>
+  <li>Resting heart rate</li>
+  <li>Sleep analysis</li>
+  <li>Workouts (type, duration, intensity)</li>
+</ul>
+<p>Redline reads this data only. It does not write anything back to Apple Health. You grant
+this access in the iOS permission prompt and can revoke it at any time in
+<em>Settings &rarr; Privacy &amp; Security &rarr; Health &rarr; Redline</em>. Revoking it stops
+new data flowing in; it does not delete data already synced, which you can remove by deleting
+your account.</p>
+
+<h3>Data you enter yourself</h3>
+<ul>
+  <li>Daily check-in responses (sleep quality, soreness, stress, energy, motivation, and similar subjective inputs)</li>
+  <li>Reaction-test results</li>
+  <li>Training sessions, exercises, sets, and personal records</li>
+  <li>Body weight entries and progress photos, if you choose to add them</li>
+  <li>Nutrition logs and targets, if you choose to use that feature</li>
+  <li>Goals, training availability, and onboarding answers</li>
+  <li>Messages you send to the in-app coach</li>
+</ul>
+
+<h3>Voice input</h3>
+<p>If you use voice entry, the app uses your device's microphone and Apple's speech
+recognition to convert speech to text. We receive the resulting text, not the audio
+recording. Speech recognition may be processed by Apple under
+<a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
+
+<h3>Technical and transactional data</h3>
+<ul>
+  <li>A push notification token, if you enable notifications</li>
+  <li>Subscription and purchase events (status, renewal, expiration) from the App Store via RevenueCat</li>
+  <li>Server logs containing request metadata and error diagnostics</li>
+</ul>
+
+<p>Redline does not use advertising identifiers, does not track you across other companies'
+apps or websites, and contains no third-party advertising or analytics SDKs.</p>
+
+<h2>2. How we use your information</h2>
+<table>
+  <tr><th>Purpose</th><th>Data used</th></tr>
+  <tr><td>Calculate your daily readiness and training-load scores</td><td>Apple Health metrics, check-in responses, training sessions</td></tr>
+  <tr><td>Generate coaching guidance, workout analysis, and chat replies</td><td>Check-ins, training history, goals, chat messages</td></tr>
+  <tr><td>Show your trends, levels, and personal records</td><td>Training sessions, body weights, personal records</td></tr>
+  <tr><td>Send an optional morning check-in reminder</td><td>Push token, notification preferences</td></tr>
+  <tr><td>Provide and restore your subscription</td><td>Purchase events, account ID</td></tr>
+  <tr><td>Fix bugs and keep the service running</td><td>Server logs, error diagnostics</td></tr>
+</table>
+
+<p>We do not sell your personal information. We do not share it with data brokers. We do not
+use it for advertising or to build marketing profiles.</p>
+
+<h2>3. Artificial intelligence processing</h2>
+<p>Redline's coaching features are powered by Claude, a large language model provided by
+Anthropic. To generate a response, we send relevant context &mdash; which may include your
+check-in answers, recent training history, goals, readiness scores, and the messages you
+write in chat &mdash; to Anthropic's API.</p>
+<p>Anthropic processes this data as our service provider in order to return a response.
+Under Anthropic's commercial terms, data submitted through the API is not used to train
+their models. See <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>.</p>
+<p>Coaching output is generated by software. It is informational and is not medical advice.</p>
+
+<h2>4. Who we share data with</h2>
+<p>We share data only with the service providers needed to run the app:</p>
+<table>
+  <tr><th>Provider</th><th>Role</th><th>What they receive</th></tr>
+  <tr><td>Supabase</td><td>Database and authentication</td><td>Account credentials and all stored app data</td></tr>
+  <tr><td>Railway</td><td>Backend hosting</td><td>Data in transit and server logs</td></tr>
+  <tr><td>Anthropic</td><td>AI coaching responses</td><td>Training context and chat messages (see section 3)</td></tr>
+  <tr><td>RevenueCat</td><td>Subscription management</td><td>Account ID and purchase events</td></tr>
+  <tr><td>Apple</td><td>App distribution, payments, push delivery</td><td>Purchase and push delivery data</td></tr>
+  <tr><td>Expo</td><td>Push notification delivery</td><td>Push token and message content</td></tr>
+</table>
+<p>We may also disclose information where required by law, or to protect the rights, safety,
+or property of Redline or its users. If Redline is ever acquired, data may transfer as part
+of that transaction; you would be notified before your data became subject to a materially
+different policy.</p>
+
+<div class="callout">
+  <p><strong>Apple Health data specifically:</strong> data read from HealthKit is used only to
+  provide the readiness, scoring, and coaching features described above. It is never used for
+  advertising, marketing, or data mining, and it is never sold or shared with data brokers,
+  as required by Apple's HealthKit policies.</p>
+</div>
+
+<h2>5. Data retention</h2>
+<p>We keep your data for as long as your account exists, because the app's value depends on
+long-term trends and baselines. When you delete your account, your personal data is deleted
+from our production database. Encrypted backups may retain copies for up to 30 days before
+rotating out. Anonymous, aggregated statistics that cannot identify you may be retained.</p>
+
+<h2>6. Your rights and choices</h2>
+<ul>
+  <li><strong>Access and correction.</strong> Most of your data is visible and editable in the app.</li>
+  <li><strong>Deletion.</strong> You can delete your account and its data from the Profile screen, or by emailing us.</li>
+  <li><strong>Health permissions.</strong> Revoke Apple Health access any time in iOS Settings.</li>
+  <li><strong>Notifications.</strong> Turn off push notifications in the app's settings or in iOS Settings.</li>
+  <li><strong>Export.</strong> Email us and we will provide a copy of your data in a portable format.</li>
+</ul>
+<p>Depending on where you live, you may have additional rights under the GDPR, UK GDPR, or the
+CCPA/CPRA &mdash; including the right to access, correct, delete, or port your data, and to
+object to certain processing. California residents are entitled to notice that we have not
+sold or shared personal information for cross-context behavioral advertising in the preceding
+twelve months. To exercise any right, email
+<a href="mailto:lucasmoraca12@gmail.com">lucasmoraca12@gmail.com</a>. We will not discriminate
+against you for exercising them.</p>
+
+<h2>7. Security</h2>
+<p>Data is encrypted in transit using TLS and encrypted at rest by our database provider.
+Authentication tokens are stored on your device in the iOS Keychain via secure storage, not
+in general application storage. Access to production systems is restricted. No system is
+perfectly secure, and we cannot guarantee absolute security.</p>
+
+<h2>8. Children</h2>
+<p>Redline is not directed to children under 13, and we do not knowingly collect personal
+information from them. Users between 13 and 18 should only use Redline with the involvement
+of a parent or guardian. If you believe a child has provided us personal information, contact
+us and we will delete it.</p>
+
+<h2>9. International users</h2>
+<p>Redline is operated from the United States and your data is processed and stored there. If
+you use the app from outside the United States, you consent to that transfer. Where required,
+we rely on Standard Contractual Clauses or equivalent safeguards with our processors.</p>
+
+<h2>10. Changes to this policy</h2>
+<p>We may update this policy as the app changes. The "last updated" date at the top will
+change, and material changes will be communicated in the app or by email. Continued use after
+an update means you accept the revised policy.</p>
+
+<h2>11. Contact</h2>
+<p>Questions, requests, or complaints:
+<a href="mailto:lucasmoraca12@gmail.com">lucasmoraca12@gmail.com</a>.</p>
+
+<footer>
+  Redline &middot; <a href="./terms.html">Terms of Use</a> &middot; <a href="./index.html">Home</a>
+</footer>
+
+</div>
+</body>
+</html>
